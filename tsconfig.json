@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@repo/types": ["packages/types/src/index.ts"],
+      "@repo/types/*": ["packages/types/src/*"],
+      "@types/*": ["packages/types/src/*"],
+      "@db/*": ["packages/database/src/*"],
+      "@repo/database": ["packages/database/src/mongo.ts"],
+      "@ui/*": ["packages/ui/src/*"]
+    }
+  }
+}
